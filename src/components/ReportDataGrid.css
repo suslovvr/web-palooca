@@ -1,0 +1,37 @@
+.palooca-grid {
+    --rdg-header-background-color: #e7f1fb;
+    --rdg-header-draggable-background-color: #d0e4f7;
+
+    --rdg-background-color: #ffffff;
+    --rdg-row-hover-background-color: #f1f7fd;
+
+    --rdg-border-color: #dee2e6;
+    --rdg-selection-color: #228be6;
+
+    --rdg-color: #343a40;
+    --rdg-font-size: 13px;
+
+    flex: 1;
+    min-height: 0;
+}
+
+.palooca-grid .rdg-header-row {
+    font-weight: 600;
+    color: #364152;
+}
+
+.palooca-grid .rdg-cell-frozen:not(.rdg-header-row *) {
+    background-color: #f8f9fa;
+    font-weight: 500;
+}
+
+.palooca-blue-grid .rdg-header-row {
+  color: #1c7ed6; /* Синий цвет (например, Mantine blue.7) */
+  font-weight: 600;
+}
+
+.palooca-grid .filter-dimension-cell {
+    text-align: right;
+    padding-right: 12px;
+    font-weight: 500;
+}
