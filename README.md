@@ -21,6 +21,19 @@ This repository contains the frontend implementation. The Java-based backend is 
 
 ### Connection Management
 
+![Connection Management](docs/images/connections.png)
+
+### Report Designer
+
+![Report Designer](docs/images/report-designer.png)
+
+### Interactive Report with Write-back
+- Cell in editing:
+![Interactive Report](docs/images/cell_in_editing.png)
+- Save changes:
+  ![Interactive Report](docs/images/cell_after_editing.png)
+### Connection Management
+
 Manage OLAP connections, including connections with dedicated write-back storage.
 
 ### Report Designer
@@ -30,7 +43,25 @@ Design multidimensional reports using a visual interface.
 ### Interactive Reports
 
 Explore analytical data and edit report values directly in the browser.
+![cell in editing](docs/images/cell_in_editing.png)
 
+### Write-back in Action
+
+The following screenshots demonstrate how write-back values
+are combined with the original analytical data:
+- **Write-back-enabled connection:** Store Cost = 414201
+![Write-back-enabled connection](docs/images/report_t2.png) 
+
+- **Original analytical connection:** Store Cost = 414200
+![Original analytical connection](docs/images/report_t1.png) 
+
+
+- **Direct write-back connection:** Store Cost = 1
+![Original analytical connection](docs/images/report_w1.png)
+ **t2 = t1 + w1** => 
+414200 + 1 = 414201
+
+The original analytical data remains unchanged.
 ## Architecture
 
 Web-Palooca separates the presentation layer, OLAP processing,
