@@ -35,6 +35,8 @@ The original analytical data remains unchanged,
 while user-entered adjustments are stored separately
 and dynamically combined with the original data.
 
+[▶ Watch Write-back in Action](video/Write_back_in_Action_small.mp4)
+
 [▶ Watch Write-back in Action](https://github.com/user-attachments/assets/1f54e0b8-5375-4640-9b35-3680c78f6524)
 
 ## Screenshots
