@@ -17,6 +17,26 @@ This repository contains the frontend implementation. The Java-based backend is 
 - Support for both read-only and write-back-enabled connections.
 - Separation of analytical data and user-entered values.
 
+## Video Demonstration — Write-back in Action
+
+Web-Palooca allows users to modify multidimensional
+reports without changing the original analytical data
+stored in ClickHouse.
+
+The demonstration shows three independent connections:
+
+- ClickHouse with write-back: Store Cost = 44247
+- Original ClickHouse data: Store Cost = 44248
+- PostgreSQL write-back storage: Store Cost = 1
+
+**44247 + 1 = 44248**
+
+The original analytical data remains unchanged,
+while user-entered adjustments are stored separately
+and dynamically combined with the original data.
+
+![Write-back in Action](video/Write_back_in_Action.mp4)
+
 ## Screenshots
 
 ### Connection Management
